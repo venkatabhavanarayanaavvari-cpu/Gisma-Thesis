@@ -1,0 +1,33 @@
+# Python packages used in the notebooks (Google Colab, Python 3.10+).
+# Colab already provides numpy, pandas, scipy, scikit-learn, matplotlib and torch;
+# the lines below are for running the notebooks elsewhere. Only deepeval is pinned
+# because Notebook 07 was tested with that exact version.
+
+# data and statistics (notebooks 01, 03, 06)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+xlogit
+openpyxl
+
+# agents (notebooks 04, 05)
+torch
+transformers
+accelerate
+bitsandbytes
+huggingface_hub
+
+# validation of the emotional rewrites (notebook 02)
+ragas
+
+# reasons, substitution quality and ML check (notebook 07)
+deepeval==4.3.7
+sentence-transformers
+xgboost
+shap
+requests
+
+# The Phi-4 judge runs through Ollama (https://ollama.com), which is installed
+# inside the notebook and is not a Python package: `ollama pull phi4:14b`.

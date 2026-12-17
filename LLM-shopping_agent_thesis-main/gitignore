@@ -1,0 +1,49 @@
+# secrets: never commit tokens or keys
+.env
+*.env
+secrets*
+hf_token*
+*_token.txt
+*.key
+*.pem
+client_secret*.json
+credentials*.json
+
+# the thesis document stays out of the repository until grading
+thesis/
+*.docx
+*.doc
+*.pdf
+
+# model files and caches
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+models/
+.ollama/
+.cache/
+huggingface/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# temporary files
+*.tmp
+*.log
+~$*
